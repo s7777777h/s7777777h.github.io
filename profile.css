@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+html[lang=en] [lang=zh-CN]:not(.switch),html[lang=zh-CN] [lang=en]:not(.switch),html[lang=en] .switch[lang=en],html[lang=zh-CN] .switch[lang=zh-CN]{display:none}
+body{max-width:1060px;margin:auto;padding:0 40px;color:#37465b;background:#fff;font:16px/1.9 "Microsoft YaHei",Arial,sans-serif}
+a{color:#12669d;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+nav,footer,.row{display:flex;align-items:center;gap:24px}
+nav{height:80px;border-bottom:1px solid #e2e9ef;font-size:15px}
+.brand{margin-right:auto;color:#173756;font:bold 23px Georgia,serif}
+.switch{border-left:1px solid #dce4ec;padding-left:24px;line-height:1.1}
+.wrapper{display:grid;grid-template-columns:260px 1fr;gap:8%;margin:74px 0 90px}
+header{text-align:center;font-size:15px;color:#536479}
+img{display:block;margin:auto}
+h1,h2,strong{color:#153656}
+h1{margin:22px 0 14px;font-size:31px;line-height:1.3}
+small{display:block;color:#607891;font:21px Georgia,"Microsoft YaHei",serif;margin-top:6px}
+.contact{display:grid;justify-items:center;gap:4px;margin-top:20px;font-family:Arial,sans-serif}
+svg{width:18px;height:18px;vertical-align:-4px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linejoin:round;margin-right:8px}
+h2{font-size:23px;margin:0 0 20px;display:flex;align-items:center;gap:20px}
+h2:after{content:"";height:1px;background:#dfe7ee;flex:1}
+p{margin:0 0 13px}
+section+section{margin-top:42px}
+.entry{position:relative;padding-left:26px;color:#536479}
+.entry:before{content:"";position:absolute;left:1px;top:11px;border:2px solid #247bb2;background:#247bb2;border-radius:50%;width:8px;height:8px}
+.entry:not(.future):after{content:"";position:absolute;left:6px;top:23px;bottom:-35px;width:2px;background:#d6e6f1}
+.future{margin-top:24px}
+.future:before{background:white}
+.row{justify-content:space-between;gap:4px;flex-wrap:wrap}
+strong{font-size:18px}
+time{font:14px/1.7 Arial,"Microsoft YaHei",sans-serif;color:#617387}
+footer{border-top:1px solid #e2e9ef;justify-content:space-between;padding:20px 0;font:13px/1.5 Arial,sans-serif;color:#617387}
+footer a{color:inherit}
+@media(max-width:800px){
+body{padding:0 6%}
+.wrapper{display:block;margin:36px 0 52px}
+header{margin-bottom:40px}
+img{width:132px;height:auto}
+nav{height:64px;gap:14px}
+.switch{padding-left:14px}
+.brand{font-size:20px}
+.row{display:grid;gap:0}
+.entry{font-size:14px}
+footer{font-size:12px;gap:8px}
+}
